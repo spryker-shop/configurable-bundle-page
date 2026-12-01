@@ -5,8 +5,6 @@
     "license": "proprietary",
     "require": {
         "php": ">=8.3",
-        "spryker-shop/price-product-widget": "^1.0.0",
-        "spryker-shop/product-search-widget": "^3.2.0",
         "spryker-shop/shop-application": "^1.0.0",
         "spryker-shop/shop-ui": "^1.40.0 || ^2.0.0",
         "spryker/application": "^3.0.0",
@@ -27,6 +25,8 @@
         "spryker/router": "*"
     },
     "suggest": {
+        "spryker-shop/price-product-widget": "If you want to show product prices in the configurator (PriceProductWidget).",
+        "spryker-shop/product-search-widget": "If you want to list the products to select for a slot (ProductConcreteSearchGridWidget).",
         "spryker/router": "Use this module if you want use the RouterProviderPlugin.",
         "spryker-shop/traceable-event-widget": "If you want the products to carry their tracking details (ProductTrackingDetailsWidget) for the traceable events."
     },
